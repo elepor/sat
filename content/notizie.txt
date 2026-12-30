@@ -1,0 +1,119 @@
+# ============================================================================
+#  NOTIZIE E INVITI - per aggiungere una notizia basta modificare questo file
+# ============================================================================
+#
+#  Copia questo modello (senza i "#"), compilalo e separa le notizie con una
+#  riga che contiene solo ===
+#
+#  titolo: Gita al Lago Santo                  (obbligatorio)
+#  data: 15/03/2027                            (giorno dell'evento)
+#  evidenza: si                                (mostra sempre in Home)
+#  immagine: assets/img/nomefoto.jpg           (facoltativo)
+#  allegato: assets/doc/volantino.pdf | Volantino
+#
+#  Testo della notizia. Lascia una riga vuota per andare a un nuovo paragrafo.
+#  Indirizzi web ed email diventano cliccabili. **Così si scrive in grassetto**.
+#
+#  - Con una data futura la notizia compare tra le "Prossime attività".
+#  - Passata la data finisce da sola tra le notizie passate.
+#  - Senza data è un "Avviso" e resta in cima finché non la cancelli.
+#  - Le righe che iniziano con # sono ignorate.
+# ============================================================================
+
+titolo: Tesseramento 2026
+
+- Ordinario: € 46
+- Familiare: € 24
+- Giovane (fino all'anno 2009): € 16
+- 2° Giovane (fino all'anno 2009, solo con un ordinario nel nucleo familiare): € 9
+- Junior ordinario (anni dal 2001 al 2008, nel nucleo familiare fa da ordinario): € 24
+- Nuova tessera o duplicato: € 4
+- Assicurazione integrativa: € 5,15
+- Copertura R.C.: € 12,50
+- Copertura infortuni personale: A € 126,50 – B € 252,90
+- Annuario cartaceo: € 2
+
+I moduli sono scaricabili dal sito della SAT: https://www.sat.tn.it/per-il-socio/moduli-assicurazione/
+
+Per dubbi o informazioni contattare Franco Ropele, cell. 349 149 3730, oppure scrivere a info@satravina.it.
+
+===
+
+titolo: In ricordo di Simone: la donazione alla Rarahil Memorial School
+
+In ricordo di Simone Navarini sono stati raccolti 4595 euro dai soci, ai quali abbiamo aggiunto 1000 euro come sezione. Sono stati versati al progetto di Fausto De Stefani “Rarahil Memorial School” di Kirtipur, con il quale da molti anni collaboriamo.
+
+Informiamo i nostri soci in merito alla possibilità di detrarre/dedurre la donazione effettuata nel corso del 2025 in memoria del presidente Simone Navarini. Sarà sufficiente per il donatore conservare la quietanza del bonifico e presentarla con la documentazione relativa ai redditi 2025; la sede centrale della SAT provvederà a comunicare le donazioni ricevute all'Agenzia delle Entrate, in modo che questo importo sia automaticamente inserito nel modello 730 precompilato.
+
+Chi fosse a conoscenza di NON SOCI che hanno effettuato la donazione è pregato di informarli, in maniera che ci facciano avere nome, cognome e codice fiscale e tengano poi copia del bonifico.
+
+===
+
+titolo: Apericena
+data: 29/11/2026
+
+Apericena della sezione.
+
+===
+
+titolo: Camminata sul sentiero SAT 691 Ravina - Vaneze
+data: 25/10/2026
+
+In ricordo di Renzo Zambaldi e Simone Navarini. L'itinerario vedrà la salita fino a Vaneze per poi scendere verso Sardagna e Belvedere. Partenza dalla piazza di Ravina alle ore 9.00.
+
+Nella stessa mattinata si farà anche una passeggiata per bambini/e e ragazzi/e con le loro famiglie, con partenza alle ore 10.30 dalla piazza di Ravina, per salire sopra maso Montalto e proseguire per Belvedere, dove ci troveremo tutti insieme per un momento conviviale a base di panini con würstel e crauti, salumi e formaggi.
+
+Per consentirci di organizzare al meglio il rinfresco è gradita la conferma della partecipazione scrivendo a info@satravina.it oppure contattando Caterina Mazzalai, cell. 347 788 9689, entro **venerdì 23 ottobre 2026**, specificando possibilmente il percorso scelto.
+
+===
+
+titolo: Gita escursionistica nel Gruppo di Brenta
+data: 18/10/2026
+
+Giro ad anello da San Lorenzo in Banale: Masi di Jon - Malga Asbelz (2000 m) - Monte Brugnol (2221 m) - Seo (17 km con 1600 metri di dislivello). Gita impegnativa ma gratificante, immersi in un angolo del Brenta poco conosciuto e selvaggio. Sosta/merenda in una baita nel gruppo dei Masi di Jon.
+
+Partenza da Ravina alle ore 6.30. Info e iscrizioni presso Alessandro Forti, cell. 340 251 3485.
+
+===
+
+titolo: Uscita per i ragazzi alla Forra del Lupo a Serrada
+data: 17/10/2026
+
+Vedi le informazioni a questi link:
+https://www.trentinograndeguerra.it/context.jsp?area=101&ID_LINK=250&id_context=10161
+https://loc.wiki/t/287936130?wa=share&og=QrGsmRn0XLs
+
+Partenza da Ravina alle ore 9.00. Info e iscrizioni presso Caterina Mazzalai, cell. 347 788 9689.
+
+===
+
+titolo: Uscita escursionistica al Monte Cogne
+data: 10/10/2026
+
+Partenza da malga Vernera bassa, in collaborazione con l'associazione SPECK&TECH. Lungo il giro avremo ben due ospiti: il responsabile del gruppo droni del CNSAS, Marco Desilvestro, e il tecnico di ricerca Daniele Tasin, che ci parleranno del soccorso alpino (https://soccorsoalpinotrentino.it/) e dell'uso dei droni nelle operazioni di ricerca e soccorso.
+
+Il ritrovo è a Impact Hub Trentino, Via Roberto da Sanseverino 95, Trento, alle 7.30, da dove partiremo per malga Vernera bassa: puoi unirti a noi a Trento (ottimizziamo i passaggi in auto) o aspettarci direttamente al parcheggio alle 8.30. L'escursione durerà circa 4 ore tra andata e ritorno. Arrivati in cima ci riposeremo ascoltando la presentazione del gruppo CNSAS sulle operazioni di soccorso in quota con i droni.
+
+Pausa pranzo lungo il percorso: portare il pranzo da casa, non ci sono rifugi nei dintorni.
+
+Info e iscrizioni: https://buytickets.at/speckandtech/2417681 oppure contattare Danilo Ropele, cell. 349 655 6043.
+
+===
+
+titolo: Corso di Mobilità Funzionale Soft
+data: 05/10/2026
+
+Lunedì 5 ottobre riprende la stagione della ginnastica. Quest'anno proviamo a cambiare e proponiamo un corso di “Mobilità funzionale soft”: una ginnastica in cui si usano tutte le articolazioni per mantenere e aumentare la mobilità, la forza e la stabilità, per stare meglio ed essere più sciolti. È sempre ginnastica sul posto, adatta a tutti.
+
+L'insegnante è Elisabetta Dallabrida, che preparerà delle lezioni adatte a noi. Le lezioni si terranno il **lunedì e il mercoledì dalle 18 alle 19**, da ottobre a dicembre.
+
+Info e iscrizioni contattando Caterina Mazzalai, cell. 347 788 9689.
+
+===
+
+titolo: SuPerNava, una giornata insieme in ricordo di Simone
+data: 06/06/2026
+
+Gara competitiva di corsa in montagna e raduno sulle Tre Cime del Bondone con partenza dalle ex caserme delle Viote (11 km e 650 m di dislivello). Verrà predisposto anche un percorso dedicato ai bambini. Seguirà il pranzo e si continuerà con un concerto di gruppi musicali amici di Simone.
+
+Le foto di SuPerNava: https://drive.google.com/drive/mobile/folders/1-q5N6aLN5UAlpnG0BHst8reh4B07s0BG

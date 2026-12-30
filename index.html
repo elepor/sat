@@ -1,183 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sezione S.A.T. Ravina - Società Alpinisti Tridentini</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,0,1;wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sito della Sezione di Ravina della S.A.T., Società Alpinisti Tridentini.">
+  <title>Sezione S.A.T. Ravina</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/site.js"></script>
 </head>
-<body>
-    <header>
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="nav-logo">
-                    <img src="images/logo-sat.svg" alt="SAT Ravina Logo" class="logo">
-                    <h1>S.A.T. Ravina</h1>
-                </div>
-                <div class="nav-menu" id="nav-menu">
-                    <a href="index.html" class="nav-link active">Home</a>
-                    <a href="pages/baita.html" class="nav-link">Baita SAT</a>
-                    <a href="pages/notizie.html" class="nav-link">Inviti e Notizie</a>
-                    <a href="pages/attivita.html" class="nav-link">Attività</a>
-                    <a href="pages/sentieri.html" class="nav-link">Sentieri</a>
-                    <a href="pages/direttivo.html" class="nav-link">Il Direttivo</a>
-                    <a href="pages/fotogallery.html" class="nav-link">Fotogallery</a>
-                    <a href="pages/contatti.html" class="nav-link">Contatti</a>
-                </div>
-                <div class="nav-toggle" id="nav-toggle">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-content">
-                <div class="hero-image">
-                    <img src="images/hero-mountain.jpg" alt="Montagne del Trentino">
-                </div>
-                <div class="hero-text">
-                    <h2>Benvenuti nel sito della Sezione di Ravina della S.A.T.</h2>
-                    <p>Società Alpinisti Tridentini - Sezione di Ravina</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Latest News -->
-        <section class="news-section">
-            <div class="container">
-                <h2>Notizie dalla Sezione</h2>
-                
-                <div class="news-item important">
-                    <h3>In Memoria di Simone</h3>
-                    <p>È con grande stupore e dolore che abbiamo appreso della prematura scomparsa del nostro giovane presidente SIMONE.</p>
-                    <p>Ci uniamo in un immenso abbraccio a Roberta, Stefano, Andrea e Sara, ai parenti e agli amici per aiutarli a superare insieme questo momento di sofferenza.</p>
-                    <p>La sua passione per la montagna lo ha portato, ancora giovane, a voler mettersi a disposizione della nostra sezione entrando nel direttivo per poi diventarne presidente. Ricorderemo la sua coinvolgente presenza alle riunioni e il suo impegno, sempre propositivo, nell'organizzare in prima persona gite ed eventi.</p>
-                    <p><strong>Il suo sorriso e la sua voglia di vivere la montagna rimarrà per sempre nei ricordi di noi satini di Ravina.</strong></p>
-                    <p class="ciao">CIAO SIMONE</p>
-                </div>
-
-                <div class="news-item">
-                    <h3>Prossimi Eventi</h3>
-                    <ul class="events-list">
-                        <li>
-                            <strong>Domenica 26 Ottobre:</strong> Camminata sul sentiero SAT 691 in ricordo di Renzo Zambaldi e Simone Navarini e passeggiata per bambini/e e ragazzi/e con le loro famiglie nei dintorni di Ravina
-                        </li>
-                        <li>
-                            <strong>Sabato 29 Novembre 2025:</strong> Apericena presso l'oratorio di Ravina
-                        </li>
-                    </ul>
-                    <p><em>Maggiori info nella pagina <a href="pages/notizie.html">INVITI E NOTIZIE</a></em></p>
-                </div>
-
-                <div class="news-item warning">
-                    <h3>Attenzione alle Zecche - TBE</h3>
-                    <p>Portiamo a conoscenza dei nostri soci che anche nella nostra zona si sono verificati casi di meningoencefalite da zecche (TBE). Consigliamo quindi vivamente di attenersi alle indicazioni dell'APSS della provincia di Trento durante le escursioni.</p>
-                    <p>Per chi volesse approfondire l'argomento può consultare il sito dell'Istituto superiore di sanità al link: <a href="https://www.epicentro.iss.it/zecche/" target="_blank">https://www.epicentro.iss.it/zecche/</a></p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Quick Links -->
-        <section class="quick-links">
-            <div class="container">
-                <h2>Sezioni</h2>
-                <div class="links-grid">
-                    <div class="link-card">
-                        <i class="fas fa-home"></i>
-                        <h3>Baita SAT</h3>
-                        <p>Informazioni sulla nostra baita e responsabile</p>
-                        <a href="pages/baita.html">Vai alla sezione</a>
-                    </div>
-                    <div class="link-card">
-                        <i class="fas fa-hiking"></i>
-                        <h3>Sentieri</h3>
-                        <p>Scopri i sentieri della zona, incluso il 614 Guardadocio</p>
-                        <a href="pages/sentieri.html">Esplora i sentieri</a>
-                    </div>
-                    <div class="link-card">
-                        <i class="fas fa-camera"></i>
-                        <h3>Fotogallery</h3>
-                        <p>Le foto delle nostre attività e escursioni</p>
-                        <a href="pages/fotogallery.html">Guarda le foto</a>
-                    </div>
-                    <div class="link-card">
-                        <i class="fas fa-users"></i>
-                        <h3>Il Direttivo</h3>
-                        <p>Conosci i membri del direttivo della sezione</p>
-                        <a href="pages/direttivo.html">Scopri di più</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- External Links -->
-        <section class="external-links">
-            <div class="container">
-                <h2>Link Utili</h2>
-                <div class="external-grid">
-                    <div class="external-item">
-                        <h4>SAT Trento</h4>
-                        <a href="http://www.sat.tn.it/" target="_blank">www.sat.tn.it</a>
-                    </div>
-                    <div class="external-item">
-                        <h4>Meteo Regionali</h4>
-                        <a href="http://www.meteotrentino.it/" target="_blank">Meteo Trentino</a>
-                        <a href="http://www.provincia.bz.it/meteo/" target="_blank">Meteo Alto Adige</a>
-                    </div>
-                    <div class="external-item">
-                        <h4>Scuola Graffer</h4>
-                        <a href="http://www.scuolagraffer.it/" target="_blank">www.scuolagraffer.it</a>
-                    </div>
-                    <div class="external-item">
-                        <h4>Trento Film Festival</h4>
-                        <a href="http://www.trentofestival.it/" target="_blank">www.trentofestival.it</a>
-                    </div>
-                    <div class="external-item">
-                        <h4>F. De Stefani</h4>
-                        <a href="http://www.rarahil.edu.np/" target="_blank">Rarahil Memorial School</a>
-                        <a href="http://www.senzafrontiere.com/" target="_blank">Fondazione Senza Frontiere ONLUS</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Sezione S.A.T. Ravina</h3>
-                    <p>Società Alpinisti Tridentini<br>Sezione di Ravina</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Contatti</h3>
-                    <p>Per informazioni e adesioni alle attività</p>
-                    <a href="pages/contatti.html">Vai ai contatti</a>
-                </div>
-                <div class="footer-section">
-                    <h3>Seguici</h3>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Sezione S.A.T. Ravina. Tutti i diritti riservati.</p>
-                <p>Pagine viste: <span id="page-views">554633</span></p>
-            </div>
+<body data-pagina="home">
+  <main id="contenuto">
+    <div class="copertina">
+      <div class="contenitore copertina-home">
+        <div>
+          <h1>Benvenuti nella Sezione di Ravina della S.A.T.</h1>
+          <p>Escursioni, scialpinismo, sentieri, la nostra baita sul Monte Bondone: la montagna vissuta insieme dal 1974.</p>
+          <a class="pulsante" href="notizie.html">Inviti e Notizie</a>
+          <a class="pulsante chiaro" href="baita.html">La nostra Baita</a>
         </div>
-    </footer>
+        <img src="assets/img/gruppo-2.jpg" alt="Gruppo di ragazzi della sezione in gita lungo un torrente">
+      </div>
+    </div>
 
-    <script src="js/script.js"></script>
+    <div class="contenitore">
+      <section>
+        <h2 id="titolo-notizie">Notizie dalla Sezione</h2>
+        <div id="ultime-notizie" class="griglia"><p class="vuoto">Caricamento…</p></div>
+        <a class="leggi" href="notizie.html">Tutti gli inviti e le notizie →</a>
+      </section>
+
+      <section class="riquadri" aria-label="Sezioni del sito">
+        <a href="baita.html"><span aria-hidden="true">🏡</span>Baita SAT</a>
+        <a href="attivita.html"><span aria-hidden="true">🧗</span>Attività</a>
+        <a href="sentieri.html"><span aria-hidden="true">🥾</span>Sentieri</a>
+        <a href="km-verticale.html"><span aria-hidden="true">⛰️</span>Km Verticale</a>
+        <a href="fotogallery.html"><span aria-hidden="true">📷</span>Fotogallery</a>
+        <a href="direttivo.html"><span aria-hidden="true">👥</span>Il Direttivo</a>
+      </section>
+
+      <section class="affiancate">
+        <article class="scheda">
+          <h2>Ciao Simone</h2>
+          <div class="foto"><img src="assets/img/simone.jpg" alt="Il presidente Simone durante una salita su neve" loading="lazy" data-zoom></div>
+          <p>È con grande stupore e dolore che abbiamo appreso della prematura scomparsa del nostro giovane presidente SIMONE.</p>
+          <p>Ci uniamo in un immenso abbraccio a Roberta, Stefano, Andrea e Sara, ai parenti e agli amici per aiutarli a superare insieme questo momento di sofferenza.</p>
+          <p>La sua passione per la montagna lo ha portato, ancora giovane, a voler mettersi a disposizione della nostra sezione entrando nel direttivo per poi diventarne presidente. Ricorderemo la sua coinvolgente presenza alle riunioni e il suo impegno, sempre propositivo, nell’organizzare in prima persona gite ed eventi.</p>
+          <p><strong>Il suo sorriso e la sua voglia di vivere la montagna rimarranno per sempre nei ricordi di noi satini di Ravina.</strong></p>
+        </article>
+
+        <div class="pila">
+          <article class="scheda">
+            <h2>Video</h2>
+            <p>“La canzon del Gioani”, video realizzato in occasione del pranzo sociale 2016 presso l’hotel Montana a Vason.</p>
+            <p><a href="https://goo.gl/photos/dQXQMUxNMNrE1RyZ7" target="_blank" rel="noopener">Guarda il video →</a></p>
+            <p>Filmato di presentazione della Rarahil Memorial School, progetto di Fausto De Stefani con il quale collaboriamo.</p>
+            <p><a href="https://photos.app.goo.gl/J7kXsmfyjvkiamDe9" target="_blank" rel="noopener">Guarda il filmato →</a></p>
+          </article>
+          <article class="scheda">
+            <h2>La nostra storia</h2>
+            <div class="foto"><img src="assets/img/quarantesimo.jpg" alt="Fotomontaggio per il 40° anniversario della sezione, 1974 - 2014" loading="lazy" data-zoom></div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
 </body>
 </html>

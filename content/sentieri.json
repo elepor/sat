@@ -1,0 +1,411 @@
+[
+ {
+  "titolo": "614 GUARDADOCIO",
+  "foto": "assets/img/4296742.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA",
+   "Difficoltà": "E",
+   "Comune": "Trento, Garniga",
+   "Denominazione": "SENTIERO DEL GUARDADOCIO",
+   "Località partenza": "MASO GRIL",
+   "Località arrivo": "GARNIGA VECCHIA - Cà de Sora",
+   "Lunghezza": "3260 metri",
+   "Tempo andata": "01:30",
+   "Tempo ritorno": "01:00",
+   "Quota minima": "409 metri",
+   "Quota massima": "933 metri",
+   "Dislivello salita": "524 metri",
+   "Dislivello discesa": "0 metri",
+   "Data aggiornamento": "2016-06-06"
+  },
+  "tappe": [
+   {
+    "localita": "MASO GRIL",
+    "quota": "409 m",
+    "distanza": "260 m",
+    "andata": "00:05",
+    "ritorno": "00:05"
+   },
+   {
+    "localita": "pr. DOSS BRUN (b.614A)",
+    "quota": "425 m",
+    "distanza": "450 m",
+    "andata": "00:10",
+    "ritorno": "00:05"
+   },
+   {
+    "localita": "VAL DELLA CALCARA",
+    "quota": "495 m",
+    "distanza": "1130 m",
+    "andata": "00:40",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "GUARDADOCIO",
+    "quota": "722 m",
+    "distanza": "1420 m",
+    "andata": "00:35",
+    "ritorno": "00:20"
+   },
+   {
+    "localita": "GARNIGA VECCHIA - Cà de Sora",
+    "quota": "933 m"
+   }
+  ]
+ },
+ {
+  "titolo": "614 A",
+  "foto": "assets/img/4296755.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA",
+   "Difficoltà": "EE",
+   "Comune": "Trento",
+   "Località partenza": "ROMAGNANO",
+   "Località arrivo": "pr. DOSS BRUN (b.614)",
+   "Lunghezza": "1800 metri",
+   "Tempo andata": "00:40",
+   "Tempo ritorno": "00:30",
+   "Quota minima": "204 metri",
+   "Quota massima": "425 metri",
+   "Dislivello salita": "221 metri",
+   "Dislivello discesa": "0 metri",
+   "Data aggiornamento": "2014-11-17"
+  },
+  "tappe": [
+   {
+    "localita": "ROMAGNANO",
+    "quota": "204 m",
+    "distanza": "1800 m",
+    "andata": "00:40",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "pr. DOSS BRUN (b.614)",
+    "quota": "425 m"
+   }
+  ]
+ },
+ {
+  "titolo": "SENTIERO 626 VAL DI GOLA",
+  "foto": "assets/img/4292396.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA",
+   "Difficoltà": "E",
+   "Comune": "Trento, Garniga",
+   "Denominazione": "SENTIERO DELLA VAL DI GOLA",
+   "Località partenza": "RAVINA (b.691)",
+   "Località arrivo": "CIMA PALON",
+   "Lunghezza": "10810 metri",
+   "Tempo andata": "05:45",
+   "Tempo ritorno": "04:00",
+   "Quota minima": "254 metri",
+   "Quota massima": "2098 metri",
+   "Dislivello salita": "1844 metri",
+   "Dislivello discesa": "0 metri",
+   "Data aggiornamento": "2016-06-08"
+  },
+  "tappe": [
+   {
+    "localita": "RAVINA (b.691)",
+    "quota": "254 m",
+    "distanza": "450 m",
+    "andata": "00:15",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "MASO MERLER",
+    "quota": "359 m",
+    "distanza": "1170 m",
+    "andata": "00:40",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "PINARA (b.693)",
+    "quota": "570 m",
+    "distanza": "1310 m",
+    "andata": "00:30",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "VAL DI GOLA - bivio da Guardiolo",
+    "quota": "650 m",
+    "distanza": "840 m",
+    "andata": "00:40",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "QUOTA 899 - in Val di Gola",
+    "quota": "899 m",
+    "distanza": "4450 m",
+    "andata": "01:50",
+    "ritorno": "01:10"
+   },
+   {
+    "localita": "SELLA MONTE PAROLET (b. 692-693)",
+    "quota": "1550 m",
+    "distanza": "530 m",
+    "andata": "00:20",
+    "ritorno": "00:15"
+   },
+   {
+    "localita": "BAITA SAT",
+    "quota": "1650 m",
+    "distanza": "310 m",
+    "andata": "00:15",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "BIVIO STRADA FORESTALE",
+    "quota": "1700 m",
+    "distanza": "1750 m",
+    "andata": "01:15",
+    "ritorno": "00:45"
+   },
+   {
+    "localita": "CIMA PALON",
+    "quota": "2098 m"
+   }
+  ]
+ },
+ {
+  "titolo": "625 SARDAGNA",
+  "foto": "assets/img/4296749.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA, SEZ. SAT SARDAGNA",
+   "Difficoltà": "E",
+   "Comune": "Trento",
+   "Località partenza": "BELVEDERE DI RAVINA",
+   "Località arrivo": "SARDAGNA (b.645)",
+   "Lunghezza": "3080 metri",
+   "Tempo andata": "01:20",
+   "Tempo ritorno": "01:00",
+   "Quota minima": "247 metri",
+   "Quota massima": "620 metri",
+   "Dislivello salita": "373 metri",
+   "Dislivello discesa": "47 metri",
+   "Data aggiornamento": "2016-06-08"
+  },
+  "tappe": [
+   {
+    "localita": "BELVEDERE DI RAVINA",
+    "quota": "247 m",
+    "distanza": "720 m",
+    "andata": "00:20",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "VAL DEI CORVI",
+    "quota": "370 m",
+    "distanza": "1040 m",
+    "andata": "00:40",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "COSTA DI SARDAGNA",
+    "quota": "620 m",
+    "distanza": "610 m",
+    "andata": "00:10",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "LA CROS - ORTI (b.648)",
+    "quota": "598 m",
+    "distanza": "710 m",
+    "andata": "00:10",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "SARDAGNA (b.645)",
+    "quota": "573 m"
+   }
+  ]
+ },
+ {
+  "titolo": "691 VANEZE",
+  "foto": "assets/img/4296751.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA, SEZ. SAT SARDAGNA",
+   "Difficoltà": "EE",
+   "Comune": "Trento",
+   "Località partenza": "RAVINA (b.626)",
+   "Località arrivo": "OSSERVATORIO - Vaneze",
+   "Lunghezza": "4280 metri",
+   "Tempo andata": "03:10",
+   "Tempo ritorno": "02:20",
+   "Quota minima": "254 metri",
+   "Quota massima": "1305 metri",
+   "Dislivello salita": "1051 metri",
+   "Dislivello discesa": "0 metri",
+   "Data aggiornamento": "2016-06-08"
+  },
+  "tappe": [
+   {
+    "localita": "RAVINA (b.626)",
+    "quota": "254 m",
+    "distanza": "510 m",
+    "andata": "00:10",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "VAL DI GOLA",
+    "quota": "337 m",
+    "distanza": "410 m",
+    "andata": "00:10",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "MASO ALTO",
+    "quota": "370 m",
+    "distanza": "310 m",
+    "andata": "00:15",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "PIAN DELLE CAMOZZE",
+    "quota": "437 m",
+    "distanza": "420 m",
+    "andata": "00:15",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "QUOTA 538",
+    "quota": "538 m",
+    "distanza": "1190 m",
+    "andata": "01:20",
+    "ritorno": "01:00"
+   },
+   {
+    "localita": "BOCCA DEL LUPO - pressi Monte Alto (b.648)",
+    "quota": "984 m",
+    "distanza": "1440 m",
+    "andata": "01:00",
+    "ritorno": "00:40"
+   },
+   {
+    "localita": "OSSERVATORIO - Vaneze",
+    "quota": "1305 m"
+   }
+  ]
+ },
+ {
+  "titolo": "692",
+  "foto": "assets/img/4296754.jpg",
+  "dati": {},
+  "tappe": [],
+  "note": [
+   "QUOTE:",
+   "S.P. 25 4° tornante 1110",
+   "SELLA DEL PAROLET bivio 626/693 1550",
+   "TEMPO DI PERCORRENZA:",
+   "SALITA ore 1.30",
+   "DISCESA ore 1.10"
+  ]
+ },
+ {
+  "titolo": "693 TERLAGA",
+  "foto": "assets/img/4292428.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA",
+   "Difficoltà": "E",
+   "Comune": "Trento",
+   "Denominazione": "SENTER DE LA TERLAGA",
+   "Località partenza": "MASO DEL BALDO",
+   "Località arrivo": "SELLA MONTE PAROLET (b.626-692)",
+   "Lunghezza": "4870 metri",
+   "Tempo andata": "03:15",
+   "Tempo ritorno": "02:20",
+   "Quota minima": "455 metri",
+   "Quota massima": "1575 metri",
+   "Dislivello salita": "1120 metri",
+   "Dislivello discesa": "25 metri",
+   "Data aggiornamento": "2016-06-08"
+  },
+  "tappe": [
+   {
+    "localita": "MASO DEL BALDO",
+    "quota": "455 m",
+    "distanza": "810 m",
+    "andata": "00:30",
+    "ritorno": "00:20"
+   },
+   {
+    "localita": "PINARA (b.626)",
+    "quota": "570 m",
+    "distanza": "1830 m",
+    "andata": "00:45",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "BELVEDERE",
+    "quota": "850 m",
+    "distanza": "680 m",
+    "andata": "00:45",
+    "ritorno": "00:30"
+   },
+   {
+    "localita": "DORSALE DELLA TERLAGA (b.693B)",
+    "quota": "1150 m",
+    "distanza": "1350 m",
+    "andata": "01:10",
+    "ritorno": "00:50"
+   },
+   {
+    "localita": "BIVIO PER CIMA PAROLET",
+    "quota": "1575 m",
+    "distanza": "200 m",
+    "andata": "00:05",
+    "ritorno": "00:10"
+   },
+   {
+    "localita": "SELLA MONTE PAROLET (b.626-692)",
+    "quota": "1550 m"
+   }
+  ]
+ },
+ {
+  "titolo": "693 B",
+  "foto": "assets/img/4296753.jpg",
+  "dati": {
+   "Gruppo Montuoso": "BONDONE - TRE CIME",
+   "Competenza": "SEZ. SAT RAVINA",
+   "Difficoltà": "E",
+   "Comune": "Garniga, Trento",
+   "Località partenza": "PRA' POSTAL (b.692)",
+   "Località arrivo": "DORSALE DELLA TERLAGA (b.693)",
+   "Lunghezza": "1020 metri",
+   "Tempo andata": "00:30",
+   "Tempo ritorno": "00:30",
+   "Quota minima": "1137 metri",
+   "Quota massima": "1150 metri",
+   "Dislivello salita": "13 metri",
+   "Dislivello discesa": "0 metri",
+   "Data aggiornamento": "2016-06-08"
+  },
+  "tappe": [
+   {
+    "localita": "PRA' POSTAL (b.692)",
+    "quota": "1137 m",
+    "distanza": "510 m",
+    "andata": "00:15",
+    "ritorno": "00:15"
+   },
+   {
+    "localita": "VALLE DELLA CALCARA",
+    "quota": "1140 m",
+    "distanza": "510 m",
+    "andata": "00:15",
+    "ritorno": "00:15"
+   },
+   {
+    "localita": "DORSALE DELLA TERLAGA (b.693)",
+    "quota": "1150 m"
+   }
+  ]
+ }
+]
